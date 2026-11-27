@@ -1,0 +1,157 @@
+:root {
+    --primaire: #2563eb;
+    --fond: #f1f5f9;
+    --texte: #1e293b;
+    --blanc: #ffffff;
+    --header: #0f172a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: var(--header);
+    padding: 15px 0;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: #60a5fa;
+}
+
+main {
+    flex: 1;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+section {
+    padding: 20px;
+}
+
+.presentation {
+    min-height: 450px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: var(--primaire);
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primaire);
+}
+
+.card {
+    background-color: var(--blanc);
+    color: var(--texte);
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.formulaire {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.btn-primary {
+    background-color: var(--primaire);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: var(--header);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mode sombre */
+
+.sombre {
+    --fond: #0f172a;
+    --texte: #f1f5f9;
+    --blanc: #1e293b;
+    --primaire: #60a5fa;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .presentation {
+        text-align: center;
+    }
+
+    .photo {
+        width: 200px;
+        height: 200px;
+        margin-top: 30px;
+    }
+
+    main {
+        padding-top: 25px;
+    }
+}
